@@ -17,3 +17,11 @@ All three plugins are available in Obsidian's official Community plugins directo
 
 - [Alt Tab macOS](https://github.com/Puhhh/alt-tab-macos) — A native macOS utility for switching individual windows with Option + Tab.
 - [Back Forward Mouse](https://github.com/Puhhh/back-forward-mouse) — A minimal macOS menu bar app for Back and Forward navigation using mouse side buttons.
+
+## Support my work
+
+If you find my projects useful, consider supporting their development. Your contributions help me maintain existing projects, fix bugs, and build new features.
+
+[![Support my work](assets/support-my-work.svg)](https://web.tribute.tg/d/VLK)
+
+Thank you for supporting open-source software!
