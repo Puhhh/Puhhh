@@ -1,9 +1,5 @@
 # Hi, I'm Aleksei 👋
 
-## About me
-
-I develop and maintain free, open-source software.
-
 ## Support my work
 
 If you find my projects useful, consider supporting their development. Your contributions help me maintain existing projects, fix bugs, and build new features.
